@@ -1,0 +1,5 @@
+Cluster ID,Name,Total Samples,Dominant Family,Dominant %,Family Diversity
+0,Discovery + Defense Evasion + Privilege Escalation,65,FormBook,44.6%,8
+1,Defense Evasion + Collection + Command and Control,71,AgentTesla,40.8%,5
+2,Defense Evasion + Discovery + Collection,44,RedLineStealer,27.3%,7
+3,Defense Evasion + Discovery + Command and Control,121,FormBook,31.4%,8

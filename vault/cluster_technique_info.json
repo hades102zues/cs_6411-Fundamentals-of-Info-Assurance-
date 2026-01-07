@@ -1,0 +1,66 @@
+{
+  "0": {
+    "id": [
+      "T1082",
+      "T1057",
+      "T1518",
+      "T1518.001",
+      "T1055"
+    ],
+    "name": [
+      "System Information Discovery",
+      "Process Discovery",
+      "Software Discovery",
+      "Security Software Discovery",
+      "Process Injection"
+    ]
+  },
+  "1": {
+    "id": [
+      "T1071",
+      "T1082",
+      "T1003",
+      "T1005",
+      "T1114"
+    ],
+    "name": [
+      "Application Layer Protocol",
+      "System Information Discovery",
+      "OS Credential Dumping",
+      "Data from Local System",
+      "Email Collection"
+    ]
+  },
+  "2": {
+    "id": [
+      "T1082",
+      "T1057",
+      "T1497",
+      "T1071",
+      "T1518"
+    ],
+    "name": [
+      "System Information Discovery",
+      "Process Discovery",
+      "Virtualization/Sandbox Evasion",
+      "Application Layer Protocol",
+      "Software Discovery"
+    ]
+  },
+  "3": {
+    "id": [
+      "T1082",
+      "T1027",
+      "T1071",
+      "T1036",
+      "T1497"
+    ],
+    "name": [
+      "System Information Discovery",
+      "Obfuscated Files or Information",
+      "Application Layer Protocol",
+      "Masquerading",
+      "Virtualization/Sandbox Evasion"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "0": {
+    "id": [
+      "TA0007",
+      "TA0005",
+      "TA0004"
+    ],
+    "name": [
+      "Discovery",
+      "Defense Evasion",
+      "Privilege Escalation"
+    ]
+  },
+  "1": {
+    "id": [
+      "TA0005",
+      "TA0009",
+      "TA0011"
+    ],
+    "name": [
+      "Defense Evasion",
+      "Collection",
+      "Command and Control"
+    ]
+  },
+  "2": {
+    "id": [
+      "TA0005",
+      "TA0007",
+      "TA0009"
+    ],
+    "name": [
+      "Defense Evasion",
+      "Discovery",
+      "Collection"
+    ]
+  },
+  "3": {
+    "id": [
+      "TA0005",
+      "TA0007",
+      "TA0011"
+    ],
+    "name": [
+      "Defense Evasion",
+      "Discovery",
+      "Command and Control"
+    ]
+  }
+}

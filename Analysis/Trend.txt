@@ -1,0 +1,187 @@
+TRENDS & PATTERNS SUMMARY FOR REPORT
+
+1. UNIVERSAL vs RARE TECHNIQUE PATTERNS
+
+Universal Techniques (80%+ of samples):
+  System Information Discovery(T1082): 93.4%
+
+Common Techniques (50-80% of samples): 8 techniques
+  Process Discovery(T1057): 67.8%
+  Application Layer Protocol(T1071): 60.1%
+  Virtualization/Sandbox Evasion(T1497): 59.8%
+  Obfuscated Files or Information(T1027): 57.1%
+  Process Injection(T1055): 57.1%
+  Software Discovery(T1518): 52.2%
+  Masquerading(T1036): 51.2%
+  Security Software Discovery(T1518.001): 50.8%
+
+Rare Techniques (<10% of samples): 78 techniques
+  System Binary Proxy Execution(T1218): 9.3%
+  Rundll32(T1218.011): 9.3%
+  Remote System Discovery(T1018): 9.3%
+  Boot or Logon Autostart Execution(T1547): 7.6%
+  Deobfuscate/Decode Files or Information(T1140): 7.3%
+  Browser Session Hijacking(T1185): 7.0%
+  Registry Run Keys / Startup Folder(T1547.001): 6.6%
+  Query Registry(T1012): 6.0%
+  PowerShell(T1059.001): 6.0%
+  Exploitation for Client Execution(T1203): 5.6%
+  File Deletion(T1070.004): 5.6%
+  Credentials In Files(T1552.001): 5.3%
+  Embedded Payloads(T1027.009): 5.3%
+  Disabling Security Tools(T1089): 5.0%
+  Steal Web Session Cookie(T1539): 5.0%
+  Archive Collected Data(T1560): 5.0%
+  PowerShell(T1086): 4.7%
+  Indirect Command Execution(T1202): 3.3%
+  System Owner/User Discovery(T1033): 3.3%
+  Peripheral Device Discovery(T1120): 2.7%
+  Automated Collection(T1119): 2.7%
+  Credentials in Files(T1081): 2.7%
+  Web Service(T1102): 2.7%
+  Replication Through Removable Media(T1091): 2.7%
+  Clipboard Data(T1115): 2.3%
+  Regsvr32(T1218.010): 2.3%
+  Create or Modify System Process(T1543): 2.3%
+  Hidden Files and Directories(T1564.001): 2.0%
+  Software Packing(T1045): 2.0%
+  Windows Service(T1543.003): 2.0%
+  Pre-OS Boot(T1542): 1.7%
+  Security Software Discovery(T1063): 1.7%
+  Bootkit(T1542.003): 1.7%
+  Data Destruction(T1485): 1.3%
+  Service Execution(T1569.002): 1.0%
+  System Services(T1569): 1.0%
+  Reflective Code Loading(T1620): 1.0%
+  Data Encrypted for Impact(T1486): 1.0%
+  Account Discovery(T1087): 1.0%
+  Proxy(T1090): 0.7%
+  Services File Permissions Weakness(T1574.010): 0.7%
+  Rootkit(T1014): 0.7%
+  Indicator Removal from Tools(T1027.005): 0.7%
+  New Service(T1050): 0.7%
+  Credential API Hooking(T1056.004): 0.7%
+  Registry Run Keys / Startup Folder(T1060): 0.7%
+  Credentials from Web Browsers(T1555.003): 0.7%
+  Credentials from Password Stores(T1555): 0.7%
+  Access Token Manipulation(T1134): 0.7%
+  LSASS Driver(T1547.008): 0.7%
+  Screen Capture(T1113): 0.7%
+  Template Injection(T1221): 0.7%
+  Shortcut Modification(T1547.009): 0.3%
+  Spearphishing Link(T1566.002): 0.3%
+  System Language Discovery(T1614.001): 0.3%
+  System Location Discovery(T1614): 0.3%
+  System Shutdown/Reboot(T1529): 0.3%
+  File and Directory Permissions Modification(T1222): 0.3%
+  DLL(T1574.001): 0.3%
+  Remote Services(T1021): 0.3%
+  Remote Desktop Protocol(T1021.001): 0.3%
+  Exfiltration Over Alternative Protocol(T1048): 0.3%
+  Data from Information Repositories(T1213): 0.3%
+  Dynamic Resolution(T1568): 0.3%
+  NTFS File Attributes(T1564.004): 0.3%
+  Phishing(T1566): 0.3%
+  Abuse Elevation Control Mechanism(T1548): 0.3%
+  Extra Window Memory Injection(T1055.011): 0.3%
+  Hidden Users(T1564.002): 0.3%
+  SIP and Trust Provider Hijacking(T1198): 0.3%
+  Systemd Service(T1543.002): 0.3%
+  Web Protocols(T1071.001): 0.3%
+  Obfuscated Files or Information(T1406): 0.3%
+  Parent PID Spoofing(T1134.004): 0.3%
+  Video Capture(T1125): 0.3%
+  Account Manipulation(T1098): 0.3%
+  File Deletion(T1107): 0.3%
+  Taint Shared Content(T1080): 0.3%
+
+ TREND: Most techniques are specialized, not universal
+2. FAMILY SPECIALIZATION PATTERNS
+
+Technique Diversity by Family:
+  Emotet              :  67 unique techniques (avg 13.8 per sample)
+  AgentTesla          :  64 unique techniques (avg 16.1 per sample)
+  LokiBot             :  63 unique techniques (avg 18.1 per sample)
+  TrickBot            :  63 unique techniques (avg 14.0 per sample)
+  RedLineStealer      :  59 unique techniques (avg 14.4 per sample)
+  Dridex              :  51 unique techniques (avg 10.4 per sample)
+  FormBook            :  41 unique techniques (avg 9.6 per sample)
+  QakBot              :  37 unique techniques (avg 10.6 per sample)
+
+ TREND: Emotet is most sophisticated (highest technique diversity)
+ TREND: QakBot is most focused (lowest technique diversity)
+3. TACTIC PREFERENCE PATTERNS
+
+Info Stealers (AgentTesla, FormBook, LokiBot, RedLineStealer):
+  Defense Evasion          : 99.0%
+  Discovery                : 96.1%
+  Privilege Escalation     : 69.3%
+
+Banking Trojans (Dridex, Emotet, QakBot, TrickBot):
+  Defense Evasion          : 96.9%
+  Discovery                : 94.8%
+  Privilege Escalation     : 62.5%
+
+ TREND: Info stealers emphasize Collection and Credential Access
+ TREND: Banking trojans emphasize Lateral Movement and C2
+4. BEHAVIORAL COMPLEXITY PATTERNS
+
+Techniques per sample (overall):
+  Average: 13.4
+  Std Dev: 6.7
+  Range: 1 to 35 techniques
+
+ TREND: Modern malware employs 13.4 techniques on average
+ TREND: High variance (6.7) suggests diverse threat landscape
+5. COMMON TECHNIQUE COMBINATIONS
+
+When top technique appears, others commonly appear with it:
+
+System Information Discovery(T1082) commonly appears with:
+  Process Discovery(T1057): 70.8% co-occurrence
+  Virtualization/Sandbox Evasion(T1497): 64.1% co-occurrence
+  Application Layer Protocol(T1071): 60.1% co-occurrence
+
+Process Discovery(T1057) commonly appears with:
+  System Information Discovery(T1082): 97.5% co-occurrence
+  Virtualization/Sandbox Evasion(T1497): 67.6% co-occurrence
+  Process Injection(T1055): 67.6% co-occurrence
+
+Application Layer Protocol(T1071) commonly appears with:
+  System Information Discovery(T1082): 93.4% co-occurrence
+  Process Injection(T1055): 67.4% co-occurrence
+  Process Discovery(T1057): 66.9% co-occurrence
+
+     Cluster          Family  Count  Percentage
+0         0      AgentTesla      4        6.15
+1         0          Dridex      5        7.69
+2         0          Emotet      4        6.15
+3         0        FormBook     29       44.62
+4         0         LokiBot      1        1.54
+5         0          QakBot     13       20.00
+6         0  RedLineStealer      2        3.08
+7         0        TrickBot      7       10.77
+8         1      AgentTesla     29       40.85
+9         1          Dridex      0        0.00
+10        1          Emotet      1        1.41
+11        1        FormBook      0        0.00
+12        1         LokiBot     19       26.76
+13        1          QakBot      0        0.00
+14        1  RedLineStealer     20       28.17
+15        1        TrickBot      2        2.82
+16        2      AgentTesla     10       22.73
+17        2          Dridex      3        6.82
+18        2          Emotet      9       20.45
+19        2        FormBook      0        0.00
+20        2         LokiBot      2        4.55
+21        2          QakBot      1        2.27
+22        2  RedLineStealer     12       27.27
+23        2        TrickBot      7       15.91
+24        3      AgentTesla     14       11.57
+25        3          Dridex     15       12.40
+26        3          Emotet     13       10.74
+27        3        FormBook     38       31.40
+28        3         LokiBot      6        4.96
+29        3          QakBot      7        5.79
+30        3  RedLineStealer     19       15.70
+31        3        TrickBot      9        7.44

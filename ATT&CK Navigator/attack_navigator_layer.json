@@ -1,0 +1,608 @@
+{
+  "name": "Malware Behavior Analysis - 8 Families (228 Samples)",
+  "versions": {
+    "attack": "14",
+    "navigator": "4.9",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "ATT&CK techniques mapped from VirusTotal behavioral analysis across AgentTesla, Dridex, Emotet, FormBook, LokiBot, QakBot, RedLineStealer, and TrickBot families",
+  "techniques": [
+    {
+      "techniqueID": "T1003",
+      "score": 81,
+      "comment": "Observed in 81 samples (26%)"
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 88,
+      "comment": "Observed in 88 samples (29%)"
+    },
+    {
+      "techniqueID": "T1010",
+      "score": 41,
+      "comment": "Observed in 41 samples (13%)"
+    },
+    {
+      "techniqueID": "T1012",
+      "score": 18,
+      "comment": "Observed in 18 samples (5%)"
+    },
+    {
+      "techniqueID": "T1014",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 33,
+      "comment": "Observed in 33 samples (10%)"
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 28,
+      "comment": "Observed in 28 samples (9%)"
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 172,
+      "comment": "Observed in 172 samples (57%)"
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 146,
+      "comment": "Observed in 146 samples (48%)"
+    },
+    {
+      "techniqueID": "T1027.005",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1027.009",
+      "score": 16,
+      "comment": "Observed in 16 samples (5%)"
+    },
+    {
+      "techniqueID": "T1033",
+      "score": 10,
+      "comment": "Observed in 10 samples (3%)"
+    },
+    {
+      "techniqueID": "T1036",
+      "score": 154,
+      "comment": "Observed in 154 samples (51%)"
+    },
+    {
+      "techniqueID": "T1045",
+      "score": 6,
+      "comment": "Observed in 6 samples (1%)"
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 55,
+      "comment": "Observed in 55 samples (18%)"
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1050",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1053",
+      "score": 33,
+      "comment": "Observed in 33 samples (10%)"
+    },
+    {
+      "techniqueID": "T1055",
+      "score": 172,
+      "comment": "Observed in 172 samples (57%)"
+    },
+    {
+      "techniqueID": "T1055.011",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 40,
+      "comment": "Observed in 40 samples (13%)"
+    },
+    {
+      "techniqueID": "T1056.004",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 204,
+      "comment": "Observed in 204 samples (67%)"
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 57,
+      "comment": "Observed in 57 samples (18%)"
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 18,
+      "comment": "Observed in 18 samples (5%)"
+    },
+    {
+      "techniqueID": "T1060",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1063",
+      "score": 5,
+      "comment": "Observed in 5 samples (1%)"
+    },
+    {
+      "techniqueID": "T1064",
+      "score": 43,
+      "comment": "Observed in 43 samples (14%)"
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 63,
+      "comment": "Observed in 63 samples (20%)"
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 17,
+      "comment": "Observed in 17 samples (5%)"
+    },
+    {
+      "techniqueID": "T1070.006",
+      "score": 41,
+      "comment": "Observed in 41 samples (13%)"
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 181,
+      "comment": "Observed in 181 samples (60%)"
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1080",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1081",
+      "score": 8,
+      "comment": "Observed in 8 samples (2%)"
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 281,
+      "comment": "Observed in 281 samples (93%)"
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 143,
+      "comment": "Observed in 143 samples (47%)"
+    },
+    {
+      "techniqueID": "T1086",
+      "score": 14,
+      "comment": "Observed in 14 samples (4%)"
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 3,
+      "comment": "Observed in 3 samples (0%)"
+    },
+    {
+      "techniqueID": "T1089",
+      "score": 15,
+      "comment": "Observed in 15 samples (4%)"
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1091",
+      "score": 8,
+      "comment": "Observed in 8 samples (2%)"
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 84,
+      "comment": "Observed in 84 samples (27%)"
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1102",
+      "score": 8,
+      "comment": "Observed in 8 samples (2%)"
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 52,
+      "comment": "Observed in 52 samples (17%)"
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 37,
+      "comment": "Observed in 37 samples (12%)"
+    },
+    {
+      "techniqueID": "T1107",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 48,
+      "comment": "Observed in 48 samples (15%)"
+    },
+    {
+      "techniqueID": "T1113",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1114",
+      "score": 67,
+      "comment": "Observed in 67 samples (22%)"
+    },
+    {
+      "techniqueID": "T1115",
+      "score": 7,
+      "comment": "Observed in 7 samples (2%)"
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 8,
+      "comment": "Observed in 8 samples (2%)"
+    },
+    {
+      "techniqueID": "T1120",
+      "score": 8,
+      "comment": "Observed in 8 samples (2%)"
+    },
+    {
+      "techniqueID": "T1125",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1129",
+      "score": 35,
+      "comment": "Observed in 35 samples (11%)"
+    },
+    {
+      "techniqueID": "T1134",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1134.004",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 22,
+      "comment": "Observed in 22 samples (7%)"
+    },
+    {
+      "techniqueID": "T1185",
+      "score": 21,
+      "comment": "Observed in 21 samples (6%)"
+    },
+    {
+      "techniqueID": "T1198",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1202",
+      "score": 10,
+      "comment": "Observed in 10 samples (3%)"
+    },
+    {
+      "techniqueID": "T1203",
+      "score": 17,
+      "comment": "Observed in 17 samples (5%)"
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1218",
+      "score": 28,
+      "comment": "Observed in 28 samples (9%)"
+    },
+    {
+      "techniqueID": "T1218.010",
+      "score": 7,
+      "comment": "Observed in 7 samples (2%)"
+    },
+    {
+      "techniqueID": "T1218.011",
+      "score": 28,
+      "comment": "Observed in 28 samples (9%)"
+    },
+    {
+      "techniqueID": "T1221",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1222",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1406",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 4,
+      "comment": "Observed in 4 samples (1%)"
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 3,
+      "comment": "Observed in 3 samples (0%)"
+    },
+    {
+      "techniqueID": "T1497",
+      "score": 180,
+      "comment": "Observed in 180 samples (59%)"
+    },
+    {
+      "techniqueID": "T1518",
+      "score": 157,
+      "comment": "Observed in 157 samples (52%)"
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 153,
+      "comment": "Observed in 153 samples (50%)"
+    },
+    {
+      "techniqueID": "T1529",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 15,
+      "comment": "Observed in 15 samples (4%)"
+    },
+    {
+      "techniqueID": "T1542",
+      "score": 5,
+      "comment": "Observed in 5 samples (1%)"
+    },
+    {
+      "techniqueID": "T1542.003",
+      "score": 5,
+      "comment": "Observed in 5 samples (1%)"
+    },
+    {
+      "techniqueID": "T1543",
+      "score": 7,
+      "comment": "Observed in 7 samples (2%)"
+    },
+    {
+      "techniqueID": "T1543.002",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 6,
+      "comment": "Observed in 6 samples (1%)"
+    },
+    {
+      "techniqueID": "T1547",
+      "score": 23,
+      "comment": "Observed in 23 samples (7%)"
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 20,
+      "comment": "Observed in 20 samples (6%)"
+    },
+    {
+      "techniqueID": "T1547.008",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1547.009",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1548",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1552",
+      "score": 54,
+      "comment": "Observed in 54 samples (17%)"
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 16,
+      "comment": "Observed in 16 samples (5%)"
+    },
+    {
+      "techniqueID": "T1552.002",
+      "score": 38,
+      "comment": "Observed in 38 samples (12%)"
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1560",
+      "score": 15,
+      "comment": "Observed in 15 samples (4%)"
+    },
+    {
+      "techniqueID": "T1562",
+      "score": 145,
+      "comment": "Observed in 145 samples (48%)"
+    },
+    {
+      "techniqueID": "T1562.001",
+      "score": 145,
+      "comment": "Observed in 145 samples (48%)"
+    },
+    {
+      "techniqueID": "T1564",
+      "score": 42,
+      "comment": "Observed in 42 samples (13%)"
+    },
+    {
+      "techniqueID": "T1564.001",
+      "score": 6,
+      "comment": "Observed in 6 samples (1%)"
+    },
+    {
+      "techniqueID": "T1564.002",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1564.003",
+      "score": 35,
+      "comment": "Observed in 35 samples (11%)"
+    },
+    {
+      "techniqueID": "T1564.004",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1568",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1569",
+      "score": 3,
+      "comment": "Observed in 3 samples (0%)"
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 3,
+      "comment": "Observed in 3 samples (0%)"
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 38,
+      "comment": "Observed in 38 samples (12%)"
+    },
+    {
+      "techniqueID": "T1573",
+      "score": 65,
+      "comment": "Observed in 65 samples (21%)"
+    },
+    {
+      "techniqueID": "T1574",
+      "score": 50,
+      "comment": "Observed in 50 samples (16%)"
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1574.002",
+      "score": 50,
+      "comment": "Observed in 50 samples (16%)"
+    },
+    {
+      "techniqueID": "T1574.010",
+      "score": 2,
+      "comment": "Observed in 2 samples (0%)"
+    },
+    {
+      "techniqueID": "T1614",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1614.001",
+      "score": 1,
+      "comment": "Observed in 1 samples (0%)"
+    },
+    {
+      "techniqueID": "T1620",
+      "score": 3,
+      "comment": "Observed in 3 samples (0%)"
+    },
+    {
+      "techniqueID": "TrickBot",
+      "score": 25,
+      "comment": "Observed in 25 samples (8%)"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#ff6666"
+    ],
+    "minValue": 0,
+    "maxValue": 281
+  },
+  "legendItems": [],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#dddddd"
+}
